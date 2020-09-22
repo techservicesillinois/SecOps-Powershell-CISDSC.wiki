@@ -20,8 +20,6 @@ PowerShell
 Enable-PSRemoting –Force
 ```
 
-If you
-
 ### Configuration
 - Increase the WinRM MaxEnvelopeSize quota. This specifies the maximum Simple Object Access Protocol (SOAP) data in kilobytes for the WinRM service. The default value for this is often too low for larger DSC configurations. Increasing this is a harmless change assuming it's kept under the supported limit of 1039440 defined in the above WinRM documentation. The default value is 500 but 2048-8192 is not uncommon for DSC usage. Below are commands for adjusting this setting, the value can be edited as needed.
 
