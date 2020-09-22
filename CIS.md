@@ -3,7 +3,7 @@
 They offer security recommendations for Windows in the following profiles.
 
 Windows 10 Enterprise
-</br>![Example](files/screenshots/windows_10_profiles.PNG)
+</br>![Example](windows_10_profiles.PNG)
 
 Windows Server
 </br>![Example](files/screenshots/server_profiles.PNG)
