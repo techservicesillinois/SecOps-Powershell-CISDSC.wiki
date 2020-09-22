@@ -5,7 +5,7 @@ Occasionally there are will be some discrepancies between the build kit (GPOs) a
 
 2) Outdated information: Sometimes a registry key for a setting will be updated. This is often reflected in the GPOs but not the documentation.
 
-3) Incomplete documentation: This is often the result of a recommended setting impacting more registry keys than the documentation implies. The below example is for recommendation 18.9.11.1.14 "(BL) Ensure 'Configure use of passwords for fixed data drives' is set to 'Disabled'" while the documentation only mentions the FDVPassphrase value the GPOs will remove the other keys if FDVPassphrase is disabled.</br>![Example](/files/screenshots/multiple_keys.PNG)
+3) Incomplete documentation: This is often the result of a recommended setting impacting more registry keys than the documentation implies. The below example is for recommendation 18.9.11.1.14 "(BL) Ensure 'Configure use of passwords for fixed data drives' is set to 'Disabled'" while the documentation only mentions the FDVPassphrase value the GPOs will remove the other keys if FDVPassphrase is disabled.</br>![Example](files/screenshots/multiple_keys.PNG)
 
 4) Incorrect audit level: Occasionally there will be a mismatch between the benchmark and GPO with the level of auditing. Ex: documentation calls for success auditing but the GPO enables success/failure. For the time being it would require manual intervention to edit the resource and the documentation should win in this case. A better solution needs to be identified. An [issue](https://github.com/techservicesillinois/SecOps-Powershell-CISDSC/issues/43) is open for this enhancement.
 
@@ -27,7 +27,7 @@ Occasionally there are will be some discrepancies between the build kit (GPOs) a
 # How do I know what to correct it to?
 https://getadmx.com/ is an amazing resource for finding the GPO admx setting name that uses a given registry key. You can use the banner at the top to browse through keys graphically or there is usually a lot of luck in just googling the key and having it's getadmx.com link show up first.
 
-Once you find the GetADMX.com page for the setting it's easy to correlate to the documentation. In the below example we see the ADMX title is "Prevent the computer from joining a homegroup" doing a CTRL+F on the documentation for that text finds "18.9.35.1 (L1) Ensure 'Prevent the computer from joining a homegroup' is set to 'Enabled'" which is our correction.</br>![Example](/files/screenshots/getadmx_example.PNG)
+Once you find the GetADMX.com page for the setting it's easy to correlate to the documentation. In the below example we see the ADMX title is "Prevent the computer from joining a homegroup" doing a CTRL+F on the documentation for that text finds "18.9.35.1 (L1) Ensure 'Prevent the computer from joining a homegroup' is set to 'Enabled'" which is our correction.</br>![Example](files/screenshots/getadmx_example.PNG)
 
 # Other info
 1) Entries in [static_corrections.csv](../static_corrections.csv) will always overwrite a match in the Excel documentation by 'ConvertTo-DSC'

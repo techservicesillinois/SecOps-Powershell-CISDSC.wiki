@@ -31,7 +31,7 @@ Some recommendations are for ranges of values not an explicit value. Examples in
 
 This will return something resembling the below screenshot. The naming convention is as follows: '111Enforcepasswordhistory' configures "1.1.1 (L1) Ensure 'Enforce password history' is set to '24 or more
 password(s)'". You can use the documentation linked above to identify the accepted values for this setting. The above code example also shows how to specify a parameter.
-</br>![Example](/files/screenshots/parameters.PNG)
+</br>![Example](files/screenshots/parameters.PNG)
 
 # Special cases
 There are a handful of special cases for customization. Those are displayed above for the legal disclaimer text and built-in account renames. These will require a value be provided as shown or their recommendation IDs be added to the ExclusionList. This is due to the fact that these fields are always organization specific so there are no safe defaults for these values.
